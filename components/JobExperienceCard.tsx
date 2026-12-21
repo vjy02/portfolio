@@ -1,17 +1,7 @@
 import Image from "next/image";
+import type { JobExperience } from "@/data/types";
 
-type Role = {
-  title: string;
-  description?: string;
-};
-
-export type JobExperienceCardProps = {
-  company: string;
-  date: string;
-  logo: string;
-  link?: string;
-  roles: Role[];
-};
+export type JobExperienceCardProps = JobExperience;
 
 export const JobExperienceCard = ({
   company,

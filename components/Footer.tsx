@@ -1,4 +1,4 @@
-import { FOOTER_ITEMS } from "@/data/constants";
+import { FOOTER_ITEMS } from "@/data/footer";
 import { getDeployDate } from "@/lib/getDeployDate";
 
 export const Footer = () => {
@@ -14,7 +14,7 @@ export const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            {footerItem.icon}
+            <footerItem.icon className="h-4 w-4" />
             {footerItem.name}
           </a>
         ))}

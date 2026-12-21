@@ -1,5 +1,5 @@
 import { JobExperienceCard } from "@/components/JobExperienceCard";
-import { JOB_EXPERIENCES } from "@/data/constants";
+import { JOB_EXPERIENCES } from "@/data/jobs";
 import { AnimatedPage } from "@/components/AnimatedPage";
 
 export default function Page() {

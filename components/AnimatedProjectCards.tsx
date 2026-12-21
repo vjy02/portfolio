@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { FaGithub } from "react-icons/fa";
-import { PROJECTS } from "@/data/constants";
+import { PROJECTS } from "@/data/projects";
 
 export const AnimatedProjectCards = () => (
   <div className="flex flex-col gap-3 md:gap-1 md:flex-row justify-between">
