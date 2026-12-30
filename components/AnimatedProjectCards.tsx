@@ -1,10 +1,11 @@
 import Image from "next/image";
 import { FaGithub } from "react-icons/fa";
 import { PROJECTS } from "@/data/projects";
+import type { Project } from "@/data/types";
 
 export const AnimatedProjectCards = () => (
   <div className="flex flex-col gap-3 md:gap-1 md:flex-row justify-between">
-    {PROJECTS.map(({ title, desc, image, github, link, color }, index) => (
+    {PROJECTS.map(({ title, desc, image, imageLink, github, color }: Project, index) => (
       <div
         key={title}
         className={`
@@ -30,9 +31,9 @@ export const AnimatedProjectCards = () => (
             <FaGithub className="h-4 w-4" />
           </a>
         )}
-        {link && image && (
+        {image && (
           <a
-            href={link}
+            href={imageLink}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full h-40 md:absolute md:bottom-0 md:left-0 md:h-32"

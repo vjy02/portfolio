@@ -24,6 +24,6 @@ export type Project = {
   desc: string;
   color: string;
   github?: string;
-  link?: string;
-  image?: string;
+  image: string;
+  imageLink: string;
 };
